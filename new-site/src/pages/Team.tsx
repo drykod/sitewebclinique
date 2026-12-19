@@ -53,7 +53,7 @@ const Team = () => {
               className="w-full rounded-lg shadow-md mb-6 max-h-[500px] object-cover"
             />
             <p className="text-xl text-brand-700 font-bold">
-              Fanny Duclos, Pascale Damphousse, Valérie Caron-Labranche et Simon Gagnon
+              Fanny Duclos, Pascale Damphousse, Valérie Caron-Labranche et Bianel Paquet
             </p>
           </div>
 
